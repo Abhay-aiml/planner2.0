@@ -1,0 +1,6 @@
+{
+  "name": "GENESIS — From Nothing to Infinity",
+  "description": "Local-first AI-powered personal life operating system with tasks, habits, health, learning, journal, analytics, and a 365-day cosmic evolution atlas.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
